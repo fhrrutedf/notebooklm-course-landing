@@ -1,0 +1,7 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "review/release-2026-12-11": false
+    }
+  }
+}
