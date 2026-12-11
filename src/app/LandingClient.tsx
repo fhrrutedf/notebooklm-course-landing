@@ -82,9 +82,9 @@ const testimonialScreenshots: TestimonialScreenshot[] = [
 const subjectCards = [
   {
     name: 'رياضيات',
-    driveUrl: 'https://drive.google.com/drive/folders/1tgdM54omePUYnnI8X8iHyBLHICfWbWKl',
-    image: '/samples/subjects/math-exam.webp',
-    tag: 'ورقة امتحان بكالوريا مع الترويسة وسلالم التصحيح',
+    driveUrl: '/samples/user/sequence-guide.webp',
+    image: '/samples/user/sequence-guide.webp',
+    tag: 'نموذج بصري لتنظيم أفكار درس المتتاليات',
   },
   {
     name: 'فيزياء',
@@ -402,7 +402,7 @@ export default function LandingClient() {
                     rel="noopener noreferrer"
                     className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-[#E7E7E4] bg-white px-3.5 py-2.5 text-xs font-bold text-[#141414] transition hover:border-[#E31E24] hover:bg-[#FFF0F2] hover:text-[#B92723]"
                   >
-                    <span>شاهد نماذج المادة</span>
+                    <span>{subject.name === 'رياضيات' ? 'شاهد النموذج البصري' : 'شاهد نماذج المادة'}</span>
                     <ExternalLink className="h-3.5 w-3.5 text-[#E31E24]" />
                   </a>
                 </div>
