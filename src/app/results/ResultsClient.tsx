@@ -535,7 +535,7 @@ export default function ResultsClient() {
         </div>
       </section>
 
-      {/* القسم الختامي: بطاقة الاشتراك وعرض السعر */}
+      {/* القسم الختامي: بطاقة الاشتراك */}
       <section className="border-t border-[#E2E2DF] bg-[#F7EDEC] px-5 py-16 md:py-24">
         <div className="mx-auto max-w-[980px]">
           <div className="text-center">
@@ -554,19 +554,12 @@ export default function ResultsClient() {
             <div className="text-center">
               <div className="flex flex-wrap items-center justify-center gap-2">
                 <span className="rounded-full bg-[#F7EDEC] px-3 py-1 text-xs font-bold text-[#B92723]">
-                  عرض التسجيل الحالي
+                  التسجيل في الكورس
                 </span>
                 <span className="rounded-full bg-red-100 border border-red-300 px-3.5 py-1 text-xs font-black text-[#B92723]">
                   🔥 مقاعد الدفعة محدودة لضمان المتابعة المباشرة مع المدرب
                 </span>
               </div>
-              <div className="mt-4 flex items-center justify-center gap-3">
-                <span className="text-xl font-bold text-[#888888] line-through decoration-2">{pricing.originalPrice}</span>
-                <span className="text-5xl font-black text-[#E3342F]">{pricing.currentPrice}</span>
-              </div>
-              {pricing.approxUsdNote && (
-                <p className="mt-1 text-xs font-bold text-[#666666] text-center">{pricing.approxUsdNote}</p>
-              )}
             </div>
 
             {/* صندوق أين وكيف تستلم الكورس */}
@@ -617,7 +610,7 @@ export default function ResultsClient() {
                 title="كورس الذكاء الاصطناعي للمعلمين"
                 affiliateRef={affiliateRef}
                 source="results_final_cta_tekram"
-                label={pricing.buttonLabel}
+                label="ابدأ التسجيل"
                 hideShamCash={pricing.hideShamCash}
               />
 
@@ -672,7 +665,7 @@ export default function ResultsClient() {
           }}
           className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-full bg-[#E3342F] px-4 py-3 text-xs font-bold text-white shadow-[0_10px_25px_rgba(227,52,47,0.4)] active:scale-95"
         >
-          <span>{pricing.mobileButtonLabel}</span>
+          <span>ابدأ التسجيل</span>
         </button>
         <a
           href={createWhatsAppLink('مرحباً، شاهدت صفحة النماذج وأريد حجز مقعدي في الكورس.')}

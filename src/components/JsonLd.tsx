@@ -9,13 +9,6 @@ export function CourseJsonLd() {
     url: 'https://course.manasadigital.com/',
     image: 'https://course.manasadigital.com/course-cover.png',
     provider: { '@type': 'Organization', name: 'Manasa Digital' },
-    offers: {
-      '@type': 'Offer',
-      price: '22',
-      priceCurrency: 'USD',
-      availability: 'https://schema.org/InStock',
-      url: 'https://course.manasadigital.com/',
-    },
     hasCourseInstance: {
       '@type': 'CourseInstance',
       courseMode: 'online',

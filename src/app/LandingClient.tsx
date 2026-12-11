@@ -21,8 +21,6 @@ import { RegistrationModal } from '@/components/RegistrationModal'
 import { affiliateMessageSuffix, resolveAffiliateRef } from '@/lib/affiliate'
 
 const WHATSAPP_PHONE = '963992596461'
-const COURSE_PRICE = '22$'
-const ORIGINAL_PRICE = '39$'
 
 type TestimonialScreenshot = {
   id: number
@@ -222,7 +220,7 @@ export default function LandingClient() {
     return `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(`${message}${suffix}`)}`
   }
 
-  const primaryWhatsAppUrl = getWhatsAppLink('مرحباً، أريد الاشتراك في كورس الذكاء الاصطناعي للمعلمين (22$).')
+  const primaryWhatsAppUrl = getWhatsAppLink('مرحباً، أريد الاشتراك في كورس الذكاء الاصطناعي للمعلمين.')
 
   return (
     <main
@@ -258,7 +256,7 @@ export default function LandingClient() {
               className="inline-flex items-center gap-1 rounded-full bg-[#E31E24] px-4 py-1.5 text-xs font-black text-white shadow-sm transition hover:bg-[#B92723]"
             >
               <Lock className="h-3 w-3" />
-              <span>سجّل الآن ({COURSE_PRICE})</span>
+              <span>سجّل الآن</span>
             </button>
           </div>
         </div>
@@ -297,13 +295,6 @@ export default function LandingClient() {
             ⚡ يختصر وقت التحضير الأسبوعي، وبنفس الوقت يجعلك معلماً محترفاً ومتميزاً أمام طلابك.
           </p>
 
-          {/* السعر المحدد */}
-          <div className="mt-6 flex items-baseline justify-center gap-2.5">
-            <span className="text-sm font-bold text-[#777]">سعر الكورس:</span>
-            <span className="text-4xl sm:text-5xl font-black text-[#E31E24]">{COURSE_PRICE}</span>
-            <span className="text-lg font-bold text-[#888] line-through decoration-2">{ORIGINAL_PRICE}</span>
-          </div>
-
           {/* الأزرار: زر واتساب أولاً وزر التسجيل ثانياً */}
           <div className="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
             <a
@@ -322,7 +313,7 @@ export default function LandingClient() {
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border-2 border-[#141414] bg-[#141414] px-7 py-3.5 text-base font-black text-white shadow-md transition hover:bg-black active:scale-98"
             >
               <Lock className="h-4 w-4 text-[#E31E24]" />
-              <span>التسجيل المباشر عبر البوابة ({COURSE_PRICE})</span>
+              <span>التسجيل المباشر عبر البوابة</span>
             </button>
           </div>
 
@@ -592,17 +583,6 @@ export default function LandingClient() {
               </li>
             </ul>
 
-            {/* السعر والرسوم */}
-            <div className="my-6 border-y border-white/10 py-5 text-center">
-              <div className="flex items-baseline justify-center gap-2">
-                <span className="text-xs text-white/50 line-through">{ORIGINAL_PRICE}</span>
-                <span className="text-4xl font-black text-[#E31E24]">{COURSE_PRICE}</span>
-              </div>
-              <div className="mt-2 text-xs text-white/70">
-                رسوم بوابة الدفع: بالبطاقات البنكية ~23.50$ إجمالي | عبر شام كاش ~22.45$ إجمالي
-              </div>
-            </div>
-
             {/* الضمان وملاحظة الشهادة */}
             <div className="space-y-2 text-xs leading-relaxed text-white/80">
               <p className="flex items-center gap-1.5 font-bold text-emerald-400">
@@ -610,7 +590,7 @@ export default function LandingClient() {
                 <span>ضمان استرجاع كامل المبلغ لمدة 7 أيام إذا لم يناسبك الكورس.</span>
               </p>
               <p className="rounded-xl bg-white/5 p-3 text-[11px] text-white/70 border border-white/10">
-                ℹ️ <strong>ملاحظة واضحة:</strong> الشهادة اختيارية برسوم منفصلة (~20$)، وتصدر بعد اختبار أو مشروع عملي باعتماد وزارة التنمية.
+                ℹ️ <strong>ملاحظة واضحة:</strong> الشهادة اختيارية برسوم منفصلة، وتصدر بعد اختبار أو مشروع عملي باعتماد وزارة التنمية.
               </p>
             </div>
 
@@ -632,7 +612,7 @@ export default function LandingClient() {
                 className="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-[#E31E24] px-6 py-3.5 text-sm font-black text-white shadow-lg transition hover:bg-[#B92723]"
               >
                 <Lock className="h-4 w-4" />
-                <span>التسجيل عبر البوابة ({COURSE_PRICE})</span>
+                <span>التسجيل عبر البوابة</span>
               </button>
             </div>
           </div>
@@ -687,7 +667,7 @@ export default function LandingClient() {
           className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-full bg-[#25D366] px-4 py-3.5 text-xs font-black text-white shadow-xl active:scale-95"
         >
           <MessageCircle className="h-4 w-4 fill-current" />
-          <span>واتساب ({COURSE_PRICE})</span>
+          <span>واتساب</span>
         </a>
         <button
           type="button"
@@ -749,8 +729,6 @@ export default function LandingClient() {
         isOpen={isRegistrationModalOpen}
         onClose={() => setIsRegistrationModalOpen(false)}
         amount={22}
-        currencySymbol="$"
-        displayPrice={COURSE_PRICE}
         source="clean_landing_page"
         whatsappLink={getWhatsAppLink('مرحباً، أريد المساعدة في التسجيل والدفع لكورس الذكاء الاصطناعي للمعلمين.')}
       />

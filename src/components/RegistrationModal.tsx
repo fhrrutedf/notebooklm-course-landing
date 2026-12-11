@@ -19,11 +19,8 @@ interface RegistrationModalProps {
   isOpen: boolean
   onClose: () => void
   amount?: number
-  currencySymbol?: string
-  displayPrice?: string
   affiliateRef?: string
   source?: string
-  hideShamCash?: boolean
   whatsappLink: string
 }
 
@@ -31,11 +28,8 @@ export function RegistrationModal({
   isOpen,
   onClose,
   amount = DEFAULT_COURSE_PRICE,
-  currencySymbol = '$',
-  displayPrice = '22$',
   affiliateRef = '',
   source = 'registration_modal',
-  hideShamCash = false,
   whatsappLink,
 }: RegistrationModalProps) {
   const [isLoading, setIsLoading] = useState(false)
@@ -93,8 +87,6 @@ export function RegistrationModal({
     }, 2500)
   }
 
-  const isGulf = currencySymbol === 'ر.س'
-
   return (
     <div
       className="fixed inset-0 z-[120] flex items-center justify-center bg-black/75 p-3 sm:p-4 backdrop-blur-sm overflow-y-auto"
@@ -133,41 +125,9 @@ export function RegistrationModal({
           </button>
         </div>
 
-        {/* Price Transparency Breakdown */}
-        <div className="mt-4 rounded-2xl bg-[#F8F8F6] p-4 border border-[#E2E2DF]">
-          <div className="flex items-center justify-between">
-            <span className="text-sm font-bold text-[#666]">سعر الكورس الأساسي:</span>
-            <span className="text-2xl font-black text-[#E31E24]">{displayPrice}</span>
-          </div>
-
-          <div className="mt-3 pt-3 border-t border-slate-200/80 text-xs text-[#555] space-y-2">
-            <div className="font-bold text-[#222] flex items-center gap-1.5">
-              <span>💳</span>
-              <span>توضيح رسوم بوابة الدفع الإلكترونية:</span>
-            </div>
-            {isGulf ? (
-              <p className="leading-relaxed">
-                يتم السداد إلكترونياً بقيمة <strong>{displayPrice}</strong> (أو ما يعادله بالدولار حسب وسيلة الدفع)، وتتولى البوابة التحقق البنكي والتفعيل الفوري.
-              </p>
-            ) : (
-              <ul className="space-y-1.5 pr-2 leading-relaxed">
-                <li className="flex items-baseline justify-between gap-2">
-                  <span>• بالبطاقات البنكية (فيزا / ماستركارد):</span>
-                  <span className="font-bold text-[#141414]">تظهر في البوابة 23.50$ (~1.50$ رسوم معالجة)</span>
-                </li>
-                {!hideShamCash && (
-                  <li className="flex items-baseline justify-between gap-2">
-                    <span>• عبر شام كاش:</span>
-                    <span className="font-bold text-[#141414]">تظهر في البوابة 22.45$ (~0.45$ رسوم معالجة)</span>
-                  </li>
-                )}
-              </ul>
-            )}
-            <p className="text-[11px] text-[#777] italic">
-              * رسوم المعالجة تفرضها وتطبقها بوابة الدفع تلقائياً عند اختيار وسيلة السداد.
-            </p>
-          </div>
-        </div>
+        <p className="mt-4 rounded-2xl bg-[#F8F8F6] p-4 text-xs leading-relaxed text-[#555] border border-[#E2E2DF]">
+          تعرض بوابة الدفع المبلغ وأي رسوم معالجة قبل تأكيد الدفع.
+        </p>
 
         {/* Guidance for 3rd Party Gateway Form */}
         <div className="mt-4 rounded-2xl bg-amber-50/90 p-4 border border-amber-200/80 text-xs leading-relaxed text-amber-950">

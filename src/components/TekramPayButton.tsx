@@ -110,7 +110,7 @@ export function TekramPayButton({
         ) : (
           <>
             <Lock className="h-4 w-4 opacity-90" />
-            <span>{label || `ابدأ التسجيل الآن (${amount}$)`}</span>
+            <span>{label || 'ابدأ التسجيل الآن'}</span>
             <ArrowLeft className="h-4 w-4 transition-transform group-hover:-translate-x-1" />
           </>
         )}
