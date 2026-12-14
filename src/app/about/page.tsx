@@ -54,7 +54,7 @@ export default function AboutTrainerPage() {
       <section className="bg-white py-16 md:py-24">
         <div className="max-w-[1000px] mx-auto px-4 grid md:grid-cols-[220px_1fr] gap-8 items-center">
           <div className="mx-auto">
-            <img src="/images/trainer-nawaf.jpg" alt="المدرب نواف البوسطة" className="w-64 h-64 md:w-72 md:h-72 rounded-2xl object-cover border-4 border-[#E3342F]/15" />
+            <img src="/images/trainer-nawaf.webp" alt="المدرب نواف البوسطة" className="w-64 h-64 md:w-72 md:h-72 rounded-2xl object-cover border-4 border-[#E3342F]/15" />
           </div>
           <div>
             <div className="inline-flex items-center gap-2 rounded-full bg-[#E3342F]/10 text-[#E3342F] px-4 py-2 text-sm font-bold mb-5">عن المدرب</div>
