@@ -68,9 +68,9 @@ export default function AboutTrainerPage() {
       <section className="py-14 md:py-20">
         <div className="max-w-[1000px] mx-auto px-4">
           <div className="grid md:grid-cols-3 gap-5 mb-12">
-            <div className="bg-white border border-[#E2E2DF] rounded-xl p-6 text-center"><div className="text-3xl font-bold text-[#E3342F]">640</div><p className="text-[#666666] text-sm mt-2">طالبًا تلقّوا تدريبًا</p></div>
-            <div className="bg-white border border-[#E2E2DF] rounded-xl p-6 text-center"><div className="text-3xl font-bold text-[#E3342F]">50+</div><p className="text-[#666666] text-sm mt-2">شركة تم تدريب موظفيها</p></div>
-            <div className="bg-white border border-[#E2E2DF] rounded-xl p-6 text-center"><div className="text-3xl font-bold text-[#E3342F]">10+</div><p className="text-[#666666] text-sm mt-2">مشاريع وأدوات أتمتة</p></div>
+            <div className="bg-white border border-[#E2E2DF] rounded-xl p-6 text-center"><div className="text-3xl font-bold text-[#E3342F]">+800</div><p className="text-[#666666] text-sm mt-2">متدرّب ومتدربة</p></div>
+            <div className="bg-white border border-[#E2E2DF] rounded-xl p-6 text-center"><div className="text-3xl font-bold text-[#E3342F]">90</div><p className="text-[#666666] text-sm mt-2">دورة تدريبية تقريباً</p></div>
+            <div className="bg-white border border-[#E2E2DF] rounded-xl p-6 text-center"><div className="text-3xl font-bold text-[#E3342F]">130</div><p className="text-[#666666] text-sm mt-2">ورشة تدريبية تقريباً</p></div>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">
